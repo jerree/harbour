@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Harbour app shell
+   ========================================================================== */
+
+.harbour-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background:
+    radial-gradient(
+      52rem 30rem at 94% -18%,
+      color-mix(in srgb, var(--harbour-green) 10%, transparent),
+      transparent 62%
+    ),
+    var(--harbour-canvas);
+  background-attachment: scroll;
+}
+
+.app-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 68px;
+  padding: 10px max(20px, calc((100% - 1180px) / 2));
+  background: color-mix(in srgb, var(--harbour-bg) 84%, transparent);
+  border-bottom: 1px solid var(--harbour-border);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.app-bar__brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.app-bar__mark {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  color: var(--harbour-green);
+  background: var(--harbour-green-dim);
+  border-radius: 11px;
+}
+
+.app-bar__mark svg {
+  width: 21px;
+  height: 21px;
+}
+
+.app-bar__brand-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.app-bar__brand-copy strong {
+  font-family: var(--harbour-font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.app-bar__brand-copy span {
+  font-size: 0.72rem;
+  color: var(--harbour-text-muted);
+}
+
+.app-bar__tabs {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  background: var(--harbour-bg-sunken);
+  border: 1px solid var(--harbour-border);
+  border-radius: 12px;
+}
+
+.app-tab {
+  min-height: 36px;
+  padding: 0 16px;
+  font-family: var(--harbour-font-body);
+  font-size: 0.84rem;
+  font-weight: 650;
+  color: var(--harbour-text-muted);
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    color var(--harbour-transition),
+    background-color var(--harbour-transition),
+    box-shadow var(--harbour-transition);
+}
+
+.app-tab:hover {
+  color: var(--harbour-text);
+}
+
+.app-tab--active,
+.app-tab--active:hover {
+  color: var(--harbour-text);
+  background: var(--harbour-bg-raised);
+  box-shadow: var(--harbour-shadow-1);
+}
+
+.app-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-bar__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: var(--harbour-text-muted);
+  white-space: nowrap;
+}
+
+.app-bar__badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--harbour-yellow);
+}
+
+.app-body {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 760px) {
+  .app-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+
+  .app-bar__brand {
+    margin-right: auto;
+  }
+
+  .app-bar__actions .app-bar__badge {
+    display: none;
+  }
+
+  .app-bar__tabs {
+    order: 3;
+    width: 100%;
+  }
+
+  .app-tab {
+    flex: 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .app-bar__brand-copy span {
+    display: none;
+  }
+}

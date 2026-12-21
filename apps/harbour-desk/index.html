@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#e7f0fe" />
+    <title>Harbour Desk — AI Receptionist</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("harbour-theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.dataset.theme = saved;
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="description" content="Harbour Desk: an AI receptionist for small businesses. Answers calls, books appointments, and alerts the owner." />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:title" content="Harbour Desk — AI Receptionist" />
+    <meta property="og:description" content="Harbour Desk answers calls, books appointments, and alerts the owner." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Harbour Desk" />
+    <meta property="og:image" content="/og-image-1200x630.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Harbour Desk — AI Receptionist" />
+    <meta name="twitter:description" content="Harbour Desk answers calls, books appointments, and alerts the owner." />
+    <meta name="twitter:image" content="/og-image-1200x630.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
