@@ -184,6 +184,13 @@ body {
   background: var(--harbour-bg);
 }
 
+button,
+input,
+select,
+textarea {
+  box-sizing: border-box;
+}
+
 *:focus-visible {
   outline: var(--harbour-focus-ring);
   outline-offset: var(--harbour-focus-offset);
@@ -1014,33 +1021,59 @@ body {
   opacity: 0.85;
 }
 
-:root:not([data-theme="dark"]) :is(.btn, .harbour-btn, .desk-btn, .arena-btn, .app-tab) {
-  border-radius: 8px;
+:root:not([data-theme="dark"]) :is(.btn, .harbour-btn, .desk-btn, .arena-btn) {
+  border-radius: 11px;
 }
 
 :root:not([data-theme="dark"]) :is(.btn--primary, .harbour-btn--primary, .desk-btn--primary, .arena-btn--primary) {
-  color: #fbffff;
-  background: linear-gradient(180deg, #3270bb 0%, #20519e 100%);
-  border-color: #20519e;
+  color: #fbf7ec;
+  background: linear-gradient(180deg, #1d3248 0%, #0d1d2f 55%, #07131f 100%);
+  border-color: rgba(207, 173, 112, 0.44);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.24),
-    2px 2px 0 rgba(27, 48, 72, 0.1),
-    0 8px 18px rgba(28, 55, 84, 0.13);
+    inset 0 1px 0 rgba(255, 248, 231, 0.2),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 1px 2px rgba(3, 10, 18, 0.28),
+    0 10px 22px -8px rgba(4, 16, 30, 0.5);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
 }
 
 :root:not([data-theme="dark"]) :is(.btn--primary, .harbour-btn--primary, .desk-btn--primary, .arena-btn--primary):hover:not(:disabled) {
-  transform: translate(-1px, -1px);
-  background: linear-gradient(180deg, #3877c2 0%, #2659a8 100%);
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, #27445f 0%, #132a41 55%, #0b1c2e 100%);
+  border-color: rgba(230, 200, 142, 0.82);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.26),
-    3px 3px 0 rgba(27, 48, 72, 0.11),
-    0 10px 22px rgba(28, 55, 84, 0.17);
+    inset 0 1px 0 rgba(255, 248, 231, 0.28),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    0 2px 4px rgba(3, 10, 18, 0.25),
+    0 16px 30px -10px rgba(4, 16, 30, 0.55),
+    0 0 22px -8px rgba(214, 178, 110, 0.45);
+}
+
+:root:not([data-theme="dark"]) :is(.btn--primary, .harbour-btn--primary, .desk-btn--primary, .arena-btn--primary):active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.35),
+    0 1px 2px rgba(3, 10, 18, 0.25);
 }
 
 :root:not([data-theme="dark"]) :is(.btn--secondary, .harbour-btn--secondary, .desk-btn--secondary, .arena-btn--secondary) {
-  background: #fff;
-  border-color: var(--harbour-border-strong);
-  box-shadow: 1px 1px 0 var(--harbour-green-dim);
+  color: var(--harbour-text);
+  background: linear-gradient(180deg, #fffefa 0%, #f7f1e6 100%);
+  border-color: rgba(126, 104, 64, 0.32);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 1px 2px rgba(7, 26, 59, 0.06),
+    0 8px 18px -12px rgba(7, 26, 59, 0.28);
+}
+
+:root:not([data-theme="dark"]) :is(.btn--secondary, .harbour-btn--secondary, .desk-btn--secondary, .arena-btn--secondary):hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, #ffffff 0%, #fcf8ef 100%);
+  border-color: rgba(126, 104, 64, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 2px 4px rgba(7, 26, 59, 0.06),
+    0 12px 22px -12px rgba(7, 26, 59, 0.32);
 }
 
 :root:not([data-theme="dark"]) .app-bar__tabs {
@@ -1444,33 +1477,59 @@ body {
   opacity: 0.9;
 }
 
-:root[data-theme="dark"] :is(.btn, .harbour-btn, .desk-btn, .arena-btn, .app-tab) {
-  border-radius: 8px;
+:root[data-theme="dark"] :is(.btn, .harbour-btn, .desk-btn, .arena-btn) {
+  border-radius: 11px;
 }
 
 :root[data-theme="dark"] :is(.btn--primary, .harbour-btn--primary, .desk-btn--primary, .arena-btn--primary) {
-  color: #f1f7fd;
-  background: linear-gradient(180deg, #4b84b8 0%, #4377a8 100%);
-  border-color: #5c95c9;
+  color: #fdf9ef;
+  background: linear-gradient(180deg, #24445d 0%, #12263b 55%, #0a1828 100%);
+  border-color: rgba(227, 197, 139, 0.55);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.14),
-    2px 2px 0 rgba(0, 8, 24, 0.38),
-    0 8px 18px rgba(0, 8, 24, 0.26);
+    inset 0 1px 0 rgba(255, 248, 231, 0.2),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.4),
+    0 1px 2px rgba(0, 8, 24, 0.45),
+    0 12px 26px -10px rgba(0, 8, 24, 0.65);
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
 }
 
 :root[data-theme="dark"] :is(.btn--primary, .harbour-btn--primary, .desk-btn--primary, .arena-btn--primary):hover:not(:disabled) {
-  transform: translate(-1px, -1px);
-  background: linear-gradient(180deg, #518dc2 0%, #4780b3 100%);
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, #2d5370 0%, #18314a 55%, #0e2235 100%);
+  border-color: rgba(238, 211, 158, 0.88);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    3px 3px 0 rgba(0, 8, 24, 0.4),
-    0 10px 22px rgba(0, 8, 24, 0.3);
+    inset 0 1px 0 rgba(255, 248, 231, 0.28),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.4),
+    0 2px 4px rgba(0, 8, 24, 0.4),
+    0 18px 34px -12px rgba(0, 8, 24, 0.7),
+    0 0 24px -8px rgba(214, 178, 110, 0.5);
+}
+
+:root[data-theme="dark"] :is(.btn--primary, .harbour-btn--primary, .desk-btn--primary, .arena-btn--primary):active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.5),
+    0 1px 2px rgba(0, 8, 24, 0.35);
 }
 
 :root[data-theme="dark"] :is(.btn--secondary, .harbour-btn--secondary, .desk-btn--secondary, .arena-btn--secondary) {
-  background: #0e203c;
-  border-color: var(--harbour-border-strong);
-  box-shadow: 1px 1px 0 rgba(0, 8, 24, 0.4);
+  color: var(--harbour-text);
+  background: linear-gradient(180deg, #152a43 0%, #0d1d31 100%);
+  border-color: rgba(214, 184, 125, 0.28);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 1px 2px rgba(0, 8, 24, 0.4),
+    0 10px 20px -12px rgba(0, 8, 24, 0.5);
+}
+
+:root[data-theme="dark"] :is(.btn--secondary, .harbour-btn--secondary, .desk-btn--secondary, .arena-btn--secondary):hover:not(:disabled) {
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, #1b344f 0%, #11253c 100%);
+  border-color: rgba(214, 184, 125, 0.5);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 2px 4px rgba(0, 8, 24, 0.4),
+    0 14px 26px -12px rgba(0, 8, 24, 0.55);
 }
 
 :root[data-theme="dark"] .app-bar__tabs {

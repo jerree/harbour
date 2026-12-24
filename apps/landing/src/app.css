@@ -366,23 +366,6 @@ input {
   animation: rise-in 700ms 120ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.hero-visual::before {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  width: 106%;
-  aspect-ratio: 1;
-  max-width: 560px;
-  background: radial-gradient(
-    circle,
-    color-mix(in srgb, var(--harbour-green) 12%, transparent) 0%,
-    transparent 68%
-  );
-  border-radius: 50%;
-  filter: blur(12px);
-  pointer-events: none;
-}
-
 .hero-visual::after {
   content: "";
   position: absolute;
@@ -1158,10 +1141,6 @@ input {
   .hero-visual {
     min-height: 0;
     padding: 10px 0 48px;
-  }
-
-  .hero-visual::before {
-    display: none;
   }
 
   .call-window {
